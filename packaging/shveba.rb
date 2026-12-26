@@ -10,7 +10,7 @@ cask "shveba" do
   desc "Reminds you to rest your eyes and take a walk"
   homepage "https://github.com/iosebi2899/shveba"
 
-  depends_on macos: ">= :golden_gate"
+  depends_on macos: :golden_gate
 
   app "Shveba.app"
 
