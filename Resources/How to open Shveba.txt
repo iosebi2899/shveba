@@ -1,0 +1,13 @@
+HOW TO OPEN SHVEBA
+
+1. Drag Shveba into the Applications folder and open it from there.
+
+2. macOS will say it could not verify Shveba. Click Done.
+   This appears because Shveba is not registered with Apple's paid
+   developer program, so Apple has not checked it.
+
+3. Open System Settings > Privacy & Security, scroll down to Security,
+   and click "Open Anyway" next to Shveba. Confirm with your password.
+
+You do this once. Shveba then lives in the menu bar, under the drop icon.
+It needs macOS 27.
